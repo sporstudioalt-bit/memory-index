@@ -1,0 +1,16 @@
+{
+  "name": "memory-index",
+  "description": "Auto-generated memory block index: names + one-line briefs first, full memory pulled only on a match. Saving stays automatic; reading is manual and on demand.",
+  "version": "0.1.0",
+  "author": {
+    "name": "AndroidHarness user"
+  },
+  "license": "MIT",
+  "keywords": [
+    "memory",
+    "recall",
+    "index",
+    "context",
+    "summaries"
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "id": "9dfd116d-6b96-4652-831b-6f60107f3d35",
+    "title": "WhatsApp silently from Harness",
+    "brief": "Send WhatsApp messages without opening WhatsApp: one quick chained step, then return to AndroidHarness immediately.",
+    "category": "preference",
+    "scope": "code/global",
+    "keywords": ["whatsapp", "harness", "background", "send", "ui"]
+  },
+  {
+    "id": "04fbf082-748f-4d1b-95de-0fa09142769f",
+    "title": "Memory-index protocol",
+    "brief": "Scan .harness/memory-index.md first; full pull only on a match. Saving automatic, reading manual.",
+    "category": "decision",
+    "scope": "code/global",
+    "keywords": ["memory-index", "index", "recall", "briefs", "protocol"]
+  }
+]
